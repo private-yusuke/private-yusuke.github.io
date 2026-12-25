@@ -1,8 +1,7 @@
 baseURL = 'https://www.yusuke.pub/'
-languageCode = 'ja-jp'
+locale = 'ja-jp'
 title = 'public_yusuke'
-disableKinds = ['categories', 'tags', 'taxonomy', 'term']
-ignoreErrors = ['error-disable-taxonomy']
+disableKinds = ['taxonomy', 'term']
 
 [params]
 latestWorksDisplayingCount = 3

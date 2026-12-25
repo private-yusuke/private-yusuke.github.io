@@ -1,7 +1,7 @@
 {{ define "main" }}
     <h1>作ったものたち</h1>
     <dl>
-        {{ range .Site.Data.i.works }}
+        {{ range hugo.Data.i.works }}
             {{ partial "work.html" . }}
         {{ end }}
     </dl>
